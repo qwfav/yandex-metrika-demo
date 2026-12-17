@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Путешествия мечты — Гид по лучшим направлениям</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">TravelGuide</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">&#9776;</button>
+      <nav class="nav" id="navMenu">
+        <a href="#destinations">Направления</a>
+        <a href="#about">О проекте</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="images/hero.jpg" alt="Горный пейзаж" class="hero-bg">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <h1>Откройте для себя новые горизонты</h1>
+        <p>Подборка лучших маршрутов для незабываемого отдыха в любое время года.</p>
+        <a href="#destinations" class="btn btn-primary" data-goal="hero_cta">Выбрать тур</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content" id="destinations">
+    <div class="section-header">
+      <h2>Популярные направления</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="nature">Природа</button>
+        <button class="filter-btn" data-filter="beach">Пляжи</button>
+        <button class="filter-btn" data-filter="city">Города</button>
+      </div>
+    </div>
+
+    <div class="cards-grid" id="cardsGrid">
+      <article class="card" data-category="nature">
+        <img src="images/mountains.jpg" alt="Алтайские горы">
+        <div class="card-body">
+          <span class="badge">Природа</span>
+          <h3>Горный Алтай</h3>
+          <p>Треккинг по живописным перевалам, чистейшие озера и звездное небо вдалеке от мегаполисов.</p>
+          <div class="card-footer">
+            <span class="price">от 45 000 ₽</span>
+            <button class="btn btn-outline details-btn" data-title="Горный Алтай" data-desc="7-дневный маршрут по Чуйскому тракту, посещение гейзерного озера и перевалов. Включены трансфер, проживание и услуги гида.">Подробнее</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="beach">
+        <img src="images/beach.jpg" alt="Солнечное побережье">
+        <div class="card-body">
+          <span class="badge">Пляжи</span>
+          <h3>Лазурный берег</h3>
+          <p>Теплое море, песчаные бухты, прогулки на яхтах и свежие морепродукты каждый день.</p>
+          <div class="card-footer">
+            <span class="price">от 68 000 ₽</span>
+            <button class="btn btn-outline details-btn" data-title="Лазурный берег" data-desc="10 дней отдыха на побережье с экскурсиями по прибрежным городкам и морской прогулкой.">Подробнее</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="city">
+        <img src="images/city.jpg" alt="Вечерний мегаполис">
+        <div class="card-body">
+          <span class="badge">Города</span>
+          <h3>Огни мегаполиса</h3>
+          <p>Архитектурные шедевры, музеи мирового уровня, гастрономические туры и ночная жизнь.</p>
+          <div class="card-footer">
+            <span class="price">от 39 000 ₽</span>
+            <button class="btn btn-outline details-btn" data-title="Огни мегаполиса" data-desc="5 дней насыщенной культурной программы: обзорные площадки, авторские экскурсии и лучшие рестораны.">Подробнее</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="nature">
+        <img src="images/forest.jpg" alt="Хвойные леса Карелии">
+        <div class="card-body">
+          <span class="badge">Природа</span>
+          <h3>Заповедная Карелия</h3>
+          <p>Водопады, мраморные каньоны, сплавы на байдарках и уютные домики в сосновом лесу.</p>
+          <div class="card-footer">
+            <span class="price">от 32 000 ₽</span>
+            <button class="btn btn-outline details-btn" data-title="Заповедная Карелия" data-desc="4 дня на природе: парк Рускеала, водопад Кивач, баня на берегу озера и дегустация местной кухни.">Подробнее</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <section class="about-section" id="about">
+    <div class="container">
+      <h2>Почему выбирают нас</h2>
+      <p>Мы подбираем проверенные маршруты, помогаем с бронированием билетов и поддерживаем путешественников 24/7.</p>
+    </div>
+  </section>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer-content">
+      <p>&copy; 2026 TravelGuide. Демонстрационный проект.</p>
+      <p>Email: info@travelguide-demo.ru</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="tourModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Закрыть">&times;</button>
+      <h3 id="modalTitle">Название тура</h3>
+      <p id="modalDesc">Описание тура</p>
+      <button class="btn btn-primary" id="bookBtn">Забронировать</button>
+      <p class="booking-status" id="bookingStatus"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
